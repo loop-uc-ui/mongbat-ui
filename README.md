@@ -1,63 +1,44 @@
 # mongbat-ui
 
-A replacement interface for the Ultima Online Enhanced Client. It changes how
-the game's windows look and work. It does not change the game itself, and you
-can switch back to the default interface at any time.
+A replacement user interface for the Ultima Online Enhanced Client. It redesigns how the game's windows look and work without modifying the game itself, and you can switch back to the default UI at any time.
 
 ## Install
 
-You need the Ultima Online Enhanced Client. The Classic Client cannot load a
-custom interface.
+Requires the **Ultima Online Enhanced Client**. The Classic Client does not support custom UIs.
 
-1. On the [releases page](https://github.com/loop-uc-ui/mongbat-ui/releases),
-   open the newest release and download its zip file. The file is named
-   after the release tag, for example `mongbat-ui-v1.0.0-beta.1.zip`.
-2. Open the folder where the game is installed. On Windows it is usually
-   `C:\Program Files (x86)\Electronic Arts\Ultima Online Enhanced`.
-3. In that folder, open `UserInterface`. If there is no folder with that
-   name, create it.
-4. Unzip the download into `UserInterface`. You now have a folder named
-   `UserInterface\mongbat-ui`. If the game is installed under
-   `Program Files`, Windows may ask for administrator permission to copy the
-   files.
-5. Start the game. On the login screen, click **Custom UI**.
-6. Under **Use Custom UI**, choose `mongbat-ui`, then click **Okay**.
+1. Open the [releases page](https://github.com/loop-uc-ui/mongbat-ui/releases) and download the `.zip` file from the latest release (for example, `mongbat-ui-v1.0.0-beta.6.zip`).
+2. Open your Ultima Online Enhanced Client installation folder (on Windows, usually `C:\Program Files (x86)\Electronic Arts\Ultima Online Enhanced`).
+3. Open the `UserInterface` folder inside it (create it if it does not exist).
+4. Extract the zip file into `UserInterface` so that you have `UserInterface\mongbat-ui`. If the game is installed in `Program Files`, Windows may prompt for administrator permission.
+5. Launch the game and click **Custom UI** on the login screen.
+6. Under **Use Custom UI**, select `mongbat-ui` and click **Okay**.
 
 ## Update
 
-Delete the folder `UserInterface\mongbat-ui`, then follow the install steps
-with the newest release. Deleting the old folder first removes files that the
-new release no longer uses.
+Delete the existing `UserInterface\mongbat-ui` folder, then follow the install steps above with the latest release zip. Deleting the old folder first ensures obsolete files are removed.
 
 ## Remove
 
-On the login screen, click **Custom UI** and choose **Default**. Then delete
-the folder `UserInterface\mongbat-ui`.
+On the login screen, click **Custom UI** and select **Default**. Then delete `UserInterface\mongbat-ui`.
 
-## Problems
+## Reporting Bugs
 
-Report a problem on the
-[issues page](https://github.com/loop-uc-ui/mongbat-ui/issues). Say:
+Report bugs on the [issues page](https://github.com/loop-uc-ui/mongbat-ui/issues) and include:
 
-- which release you installed,
-- what you did, what you expected and what happened,
-- a screenshot, if the problem can be seen.
+- The release version you have installed.
+- Steps to reproduce, what you expected to happen, and what actually happened.
+- A screenshot, if the issue is visual.
 
-A log helps. In the game, open Settings, and on the Options page, under
-System, turn on **Write a log for bug reports**. Make the problem happen again.
-The game writes `logs/lua.log` in its install folder. Attach that file to the
-issue as a file, by dragging it in. Do not paste it, because it is UTF-16
-text. Copy the file before you start the game again, because the game
-rewrites it at every start. Then turn the setting off, because the file grows
-while it is on.
+Attaching a client log is very helpful:
+
+1. In-game, open **User Settings**, go to the **System** tab, and enable **Write a Log for Bug Reports**.
+2. Reproduce the problem. The client writes `logs/lua.log` in its installation folder.
+3. Copy `logs/lua.log` before restarting the game (the client overwrites it on every launch).
+4. Attach `logs/lua.log` directly to your issue rather than pasting its contents, since it is UTF-16 encoded.
+5. Turn **Write a Log for Bug Reports** back off afterward so the log file does not grow continuously.
 
 ## License
 
-The UI in each release is under the [MIT License](LICENSE).
-[NOTICE.md](NOTICE.md) says what the license does not cover: the icons, the
-Inter font and material from the game client. No game files are included
-here. To use this UI, you need your own installed copy of the client.
+The UI code in each release is licensed under the [MIT License](LICENSE). See [NOTICE.md](NOTICE.md) for assets excluded from the MIT license (icons, the Inter font, and game client material). No game files are included; you need your own installed copy of the client.
 
-Ultima Online is a trademark of Electronic Arts Inc. This project is not
-affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online
-Games.
+Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with or endorsed by Electronic Arts Inc. or Broadsword Online Games.
