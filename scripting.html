@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scripting · mongbat-ui</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="index.html">mongbat-ui</a>
+  <a href="index.html">Home</a>
+  <a href="windows/index.html">Windows</a>
+  <a href="scripting.html" aria-current="page">Scripting</a>
+  <a href="releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main><h1 dir="auto">Macro Scripts</h1>
+<p dir="auto">Write macros as plain text, one step per line.</p>
+<pre class="notranslate"><code class="notranslate">-- Heal, cure, and attack
+cast "Greater Heal" on self when self.health &lt; 60%
+cast "Cure" on target when target.isPoisoned and target.distance &lt;= 10
+cast "Energy Bolt" on target when target.isHostile
+wait 1.5
+say "Next!"
+</code></pre>
+<h2 dir="auto">Basics</h2>
+<ul dir="auto">
+<li>Click <strong>Script</strong> in the Macros window to edit a macro as text.</li>
+<li>Lines starting with <code class="notranslate">--</code> are comments.</li>
+<li>Scripts are case-insensitive.</li>
+<li>Wrap multi-word names in quotes, such as <code class="notranslate">cast "Greater Heal"</code>.</li>
+<li>Press <strong>Tab</strong> to cycle through autocomplete suggestions and <strong>Enter</strong> to accept one.</li>
+<li>Invalid lines turn red, with an error message displayed below the editor.</li>
+<li>Some step types (such as Equipment Sets) cannot be written in script mode.</li>
+<li>You can run a single <code class="notranslate">cast</code> or <code class="notranslate">skill</code> command directly from chat by prefixing it with <code class="notranslate">/</code>, such as <code class="notranslate">/cast "Greater Heal" on self</code>.</li>
+</ul>
+<h2 dir="auto">Actions</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Syntax</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">cast "Spell"</code></td>
+<td>Casts a spell.</td>
+</tr>
+<tr>
+<td><code class="notranslate">skill "Skill"</code></td>
+<td>Uses a skill.</td>
+</tr>
+<tr>
+<td><code class="notranslate">ability primary</code></td>
+<td>Uses your weapon's primary special ability.</td>
+</tr>
+<tr>
+<td><code class="notranslate">ability secondary</code></td>
+<td>Uses your weapon's secondary special ability.</td>
+</tr>
+<tr>
+<td><code class="notranslate">ability "Ability"</code></td>
+<td>Uses a racial or special ability, such as <code class="notranslate">"Stone Form"</code>.</td>
+</tr>
+<tr>
+<td><code class="notranslate">do "Action"</code></td>
+<td>Runs an action from the <strong>Add a step</strong> list, such as <code class="notranslate">"Toggle War Mode"</code>.</td>
+</tr>
+<tr>
+<td><code class="notranslate">use "Item"</code></td>
+<td>Uses an item from your backpack (currently supports <code class="notranslate">"Bandage"</code>).</td>
+</tr>
+<tr>
+<td><code class="notranslate">say "text"</code></td>
+<td>Speaks in chat. <code class="notranslate">emote</code>, <code class="notranslate">whisper</code>, and <code class="notranslate">yell</code> work the same way.</td>
+</tr>
+<tr>
+<td><code class="notranslate">wait seconds</code></td>
+<td>Pauses for the given duration, such as <code class="notranslate">wait 1.5</code>.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<ul dir="auto">
+<li>Add <code class="notranslate">on self</code>, <code class="notranslate">on target</code>, or <code class="notranslate">on cursor</code> to target <code class="notranslate">cast</code>, <code class="notranslate">skill</code>, <code class="notranslate">do</code>, or <code class="notranslate">use</code>.</li>
+<li>Use <code class="notranslate">use "Bandage" on self</code> inside multi-step macros (<code class="notranslate">do "Bandage Self"</code> stops the macro after running).</li>
+</ul>
+<h2 dir="auto">Conditions</h2>
+<p dir="auto">Append <code class="notranslate">when &lt;condition&gt;</code> to run a step only if the condition is true.</p>
+<pre class="notranslate"><code class="notranslate">cast "Greater Heal" on self when self.health &lt; 60%
+cast "Cure" on self when self.isPoisoned and not self.isHidden
+cast "Heal" on target when (target.isFriend or target.isPartyMember) and target.health &lt; 50%
+</code></pre>
+<ul dir="auto">
+<li>Numeric operators: <code class="notranslate">&lt;</code>, <code class="notranslate">&lt;=</code>, <code class="notranslate">=</code>, <code class="notranslate">!=</code>, <code class="notranslate">&gt;=</code>, <code class="notranslate">&gt;</code>.</li>
+<li>Append <code class="notranslate">%</code> to compare as a percentage of the maximum (for example, <code class="notranslate">self.health &lt; 60%</code>).</li>
+<li>Combine conditions with <code class="notranslate">and</code>, <code class="notranslate">or</code>, <code class="notranslate">not</code>, and parentheses <code class="notranslate">(...)</code>.</li>
+<li>If a step's condition is false, the step is skipped.</li>
+<li>When you have no target, all <code class="notranslate">target.*</code> checks evaluate to false except <code class="notranslate">not target.exists</code>.</li>
+</ul>
+<h2 dir="auto"><code class="notranslate">self</code> Properties</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Numeric</th>
+<th>Supports <code class="notranslate">%</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">self.health</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.mana</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.stamina</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.str</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.dex</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.int</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.weight</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.followers</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.luck</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.skill("Skill")</code></td>
+<td>Yes (% of skill cap)</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.petHealth</code></td>
+<td><code class="notranslate">%</code> only (lowest health among your pets)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Boolean</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">self.isPoisoned</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">self.isCursed</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">self.isParalyzed</code></td>
+<td>Requires the shard to send the buff.</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.isHidden</code></td>
+<td>Requires the shard to send the buff.</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.isDead</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">self.isOverweight</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">self.isWarMode</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">self.hasBuff("Buff")</code></td>
+<td>Matches a buff or debuff by its buff bar name.</td>
+</tr>
+<tr>
+<td><code class="notranslate">self.isBuff...</code></td>
+<td>Shorthand for <code class="notranslate">hasBuff</code> without spaces (e.g. <code class="notranslate">self.isBuffDivineFury</code>).</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto"><code class="notranslate">target</code> Properties</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Numeric</th>
+<th>Supports <code class="notranslate">%</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">target.health</code></td>
+<td><code class="notranslate">%</code> only</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.distance</code></td>
+<td>No</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Boolean</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">target.exists</code></td>
+<td>True when you have an active target.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isMobile</code></td>
+<td>True for creatures and players.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isPoisoned</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isCursed</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isDead</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isPartyMember</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isPet</code></td>
+<td>True for your own pet.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isInnocent</code></td>
+<td>Blue.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isFriend</code></td>
+<td>Green.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isAttackable</code></td>
+<td>Grey.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isCriminal</code></td>
+<td>Grey.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isEnemy</code></td>
+<td>Orange.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isMurderer</code></td>
+<td>Red.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isInvulnerable</code></td>
+<td>Yellow.</td>
+</tr>
+<tr>
+<td><code class="notranslate">target.isHostile</code></td>
+<td>Grey, orange, or red.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto">Object Handle Filters</h2>
+<p dir="auto">You can create custom object-handle filters under <strong>User Settings → Object Handles</strong> using <code class="notranslate">object</code> conditions:</p>
+<pre class="notranslate"><code class="notranslate">object.isHostile
+object.isPet
+object.name("orc or troll")
+object.isMobile and object.health &lt; 50% and object.distance &lt; 5
+</code></pre>
+<ul dir="auto">
+<li><code class="notranslate">object</code> supports all <code class="notranslate">target</code> properties except <code class="notranslate">exists</code>.</li>
+<li>Filters can also reference <code class="notranslate">self</code> properties.</li>
+<li><code class="notranslate">object.name("text")</code> matches the object's nameplate text using standard search matching.</li>
+<li>Filter names and <code class="notranslate">object.name</code> values may only contain letters, numbers, and spaces.</li>
+</ul>
+<h2 dir="auto">Alerts</h2>
+<p dir="auto">You can create custom alerts under <strong>User Settings → Alerts</strong> with a message and a <code class="notranslate">self</code> or <code class="notranslate">target</code> condition:</p>
+<pre class="notranslate"><code class="notranslate">self.health &lt; 35%
+self.isPoisoned
+self.hasBuff("Webbing")
+target.health &lt; 20%
+</code></pre>
+<ul dir="auto">
+<li>An alert triggers once when its condition becomes true, and will not fire again until the condition becomes false and true again.</li>
+<li>Choose <strong>Overhead</strong> to display the message above your character, or <strong>System</strong> to print it in chat.</li>
+<li>Alert messages may only contain letters, numbers, and spaces.</li>
+</ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

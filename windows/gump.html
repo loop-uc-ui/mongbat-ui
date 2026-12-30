@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server Dialogs · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Server Dialogs</h1>
+<p dir="auto">Displays server-sent dialogs (gumps) such as travel menus, runebooks, vendor search, house menus, and confirmations.</p>
+<div class="grid">
+  <figure id="bankactions">
+    <div class="shot"><a href="gump/bankactions.png"><img src="gump/bankactions.png" alt="Server Dialogs, bankactions" loading="lazy"></a></div>
+    <figcaption>Banker actions dialog with balance and banking options.</figcaption>
+  </figure>
+  <figure id="baseconfirm">
+    <div class="shot"><a href="gump/baseconfirm.png"><img src="gump/baseconfirm.png" alt="Server Dialogs, baseconfirm" loading="lazy"></a></div>
+    <figcaption>Generic yes/no confirmation prompt.</figcaption>
+  </figure>
+  <figure id="decorator">
+    <div class="shot"><a href="gump/decorator.png"><img src="gump/decorator.png" alt="Server Dialogs, decorator" loading="lazy"></a></div>
+    <figcaption>Interior Decorator tool command list.</figcaption>
+  </figure>
+  <figure id="decorator-chosen">
+    <div class="shot"><a href="gump/decorator-chosen.png"><img src="gump/decorator-chosen.png" alt="Server Dialogs, decorator-chosen" loading="lazy"></a></div>
+    <figcaption>Interior Decorator with a command selected.</figcaption>
+  </figure>
+  <figure id="decorator-gethue">
+    <div class="shot"><a href="gump/decorator-gethue.png"><img src="gump/decorator-gethue.png" alt="Server Dialogs, decorator-gethue" loading="lazy"></a></div>
+    <figcaption>Interior Decorator showing the Get Hue option.</figcaption>
+  </figure>
+  <figure id="entry">
+    <div class="shot"><a href="gump/entry.png"><img src="gump/entry.png" alt="Server Dialogs, entry" loading="lazy"></a></div>
+    <figcaption>A text-entry prompt.</figcaption>
+  </figure>
+  <figure id="eventturnin">
+    <div class="shot"><a href="gump/eventturnin.png"><img src="gump/eventturnin.png" alt="Server Dialogs, eventturnin" loading="lazy"></a></div>
+    <figcaption>Event Turn-In item list.</figcaption>
+  </figure>
+  <figure id="eventturnin-selected">
+    <div class="shot"><a href="gump/eventturnin-selected.png"><img src="gump/eventturnin-selected.png" alt="Server Dialogs, eventturnin-selected" loading="lazy"></a></div>
+    <figcaption>Event Turn-In with an item selected.</figcaption>
+  </figure>
+  <figure id="gatewarning">
+    <div class="shot"><a href="gump/gatewarning.png"><img src="gump/gatewarning.png" alt="Server Dialogs, gatewarning" loading="lazy"></a></div>
+    <figcaption>Moongate travel warning confirmation dialog.</figcaption>
+  </figure>
+  <figure id="helpmenu">
+    <div class="shot"><a href="gump/helpmenu.png"><img src="gump/helpmenu.png" alt="Server Dialogs, helpmenu" loading="lazy"></a></div>
+    <figcaption>Help Menu first page of support categories.</figcaption>
+  </figure>
+  <figure id="helpmenu-page2">
+    <div class="shot"><a href="gump/helpmenu-page2.png"><img src="gump/helpmenu-page2.png" alt="Server Dialogs, helpmenu-page2" loading="lazy"></a></div>
+    <figcaption>Help Menu second page of support categories.</figcaption>
+  </figure>
+  <figure id="helpprompt">
+    <div class="shot"><a href="gump/helpprompt.png"><img src="gump/helpprompt.png" alt="Server Dialogs, helpprompt" loading="lazy"></a></div>
+    <figcaption>Help request text-entry prompt.</figcaption>
+  </figure>
+  <figure id="holidaygift">
+    <div class="shot"><a href="gump/holidaygift.png"><img src="gump/holidaygift.png" alt="Server Dialogs, holidaygift" loading="lazy"></a></div>
+    <figcaption>Holiday Gift selection dialog.</figcaption>
+  </figure>
+  <figure id="housemenu">
+    <div class="shot"><a href="gump/housemenu.png"><img src="gump/housemenu.png" alt="Server Dialogs, housemenu" loading="lazy"></a></div>
+    <figcaption>House Menu information overview.</figcaption>
+  </figure>
+  <figure id="housemenu-banlist">
+    <div class="shot"><a href="gump/housemenu-banlist.png"><img src="gump/housemenu-banlist.png" alt="Server Dialogs, housemenu-banlist" loading="lazy"></a></div>
+    <figcaption>House Menu ban list page.</figcaption>
+  </figure>
+  <figure id="housemenu-coownerlist">
+    <div class="shot"><a href="gump/housemenu-coownerlist.png"><img src="gump/housemenu-coownerlist.png" alt="Server Dialogs, housemenu-coownerlist" loading="lazy"></a></div>
+    <figcaption>House Menu co-owner list page.</figcaption>
+  </figure>
+  <figure id="housemenu-customize">
+    <div class="shot"><a href="gump/housemenu-customize.png"><img src="gump/housemenu-customize.png" alt="Server Dialogs, housemenu-customize" loading="lazy"></a></div>
+    <figcaption>House Menu customization options page.</figcaption>
+  </figure>
+  <figure id="housemenu-ownership">
+    <div class="shot"><a href="gump/housemenu-ownership.png"><img src="gump/housemenu-ownership.png" alt="Server Dialogs, housemenu-ownership" loading="lazy"></a></div>
+    <figcaption>House Menu ownership and transfer options.</figcaption>
+  </figure>
+  <figure id="housemenu-security">
+    <div class="shot"><a href="gump/housemenu-security.png"><img src="gump/housemenu-security.png" alt="Server Dialogs, housemenu-security" loading="lazy"></a></div>
+    <figcaption>House Menu security and access settings.</figcaption>
+  </figure>
+  <figure id="housemenu-storage">
+    <div class="shot"><a href="gump/housemenu-storage.png"><img src="gump/housemenu-storage.png" alt="Server Dialogs, housemenu-storage" loading="lazy"></a></div>
+    <figcaption>House Menu lockdown and secure storage counts.</figcaption>
+  </figure>
+  <figure id="insurancemenu">
+    <div class="shot"><a href="gump/insurancemenu.png"><img src="gump/insurancemenu.png" alt="Server Dialogs, insurancemenu" loading="lazy"></a></div>
+    <figcaption>Item Insurance menu listing equipped items.</figcaption>
+  </figure>
+  <figure id="insurancemenu-mixed">
+    <div class="shot"><a href="gump/insurancemenu-mixed.png"><img src="gump/insurancemenu-mixed.png" alt="Server Dialogs, insurancemenu-mixed" loading="lazy"></a></div>
+    <figcaption>Item Insurance menu with both insured and uninsured items.</figcaption>
+  </figure>
+  <figure id="insureconfirm">
+    <div class="shot"><a href="gump/insureconfirm.png"><img src="gump/insureconfirm.png" alt="Server Dialogs, insureconfirm" loading="lazy"></a></div>
+    <figcaption>Confirmation dialog for insuring selected items.</figcaption>
+  </figure>
+  <figure id="jawbone">
+    <div class="shot"><a href="gump/jawbone.png"><img src="gump/jawbone.png" alt="Server Dialogs, jawbone" loading="lazy"></a></div>
+    <figcaption>A Serpent's Jawbone destination list with one location selected.</figcaption>
+  </figure>
+  <figure id="list">
+    <div class="shot"><a href="gump/list.png"><img src="gump/list.png" alt="Server Dialogs, list" loading="lazy"></a></div>
+    <figcaption>A travel dialog listing ten towns with Next and Okay buttons.</figcaption>
+  </figure>
+  <figure id="loyalty">
+    <div class="shot"><a href="gump/loyalty.png"><img src="gump/loyalty.png" alt="Server Dialogs, loyalty" loading="lazy"></a></div>
+    <figcaption>Loyalty Ratings summary across factions and cities.</figcaption>
+  </figure>
+  <figure id="loyalty-city">
+    <div class="shot"><a href="gump/loyalty-city.png"><img src="gump/loyalty-city.png" alt="Server Dialogs, loyalty-city" loading="lazy"></a></div>
+    <figcaption>City Loyalty Ratings detail view.</figcaption>
+  </figure>
+  <figure id="loyalty-declare">
+    <div class="shot"><a href="gump/loyalty-declare.png"><img src="gump/loyalty-declare.png" alt="Server Dialogs, loyalty-declare" loading="lazy"></a></div>
+    <figcaption>City Loyalty citizenship declaration prompt.</figcaption>
+  </figure>
+  <figure id="luckydealer">
+    <div class="shot"><a href="gump/luckydealer.png"><img src="gump/luckydealer.png" alt="Server Dialogs, luckydealer" loading="lazy"></a></div>
+    <figcaption>Lucky Dealer dice game dialog.</figcaption>
+  </figure>
+  <figure id="luckydealer-empty">
+    <div class="shot"><a href="gump/luckydealer-empty.png"><img src="gump/luckydealer-empty.png" alt="Server Dialogs, luckydealer-empty" loading="lazy"></a></div>
+    <figcaption>Lucky Dealer dialog with no active bet.</figcaption>
+  </figure>
+  <figure id="message">
+    <div class="shot"><a href="gump/message.png"><img src="gump/message.png" alt="Server Dialogs, message" loading="lazy"></a></div>
+    <figcaption>A long message with OK and Cancel buttons.</figcaption>
+  </figure>
+  <figure id="moongate">
+    <div class="shot"><a href="gump/moongate.png"><img src="gump/moongate.png" alt="Server Dialogs, moongate" loading="lazy"></a></div>
+    <figcaption>A moongate dialog with facets on the left and a town selected.</figcaption>
+  </figure>
+  <figure id="petresurrect">
+    <div class="shot"><a href="gump/petresurrect.png"><img src="gump/petresurrect.png" alt="Server Dialogs, petresurrect" loading="lazy"></a></div>
+    <figcaption>Bonded pet resurrection confirmation dialog.</figcaption>
+  </figure>
+  <figure id="publishnews">
+    <div class="shot"><a href="gump/publishnews.png"><img src="gump/publishnews.png" alt="Server Dialogs, publishnews" loading="lazy"></a></div>
+    <figcaption>Ultima Online Publish News notice.</figcaption>
+  </figure>
+  <figure id="questlog">
+    <div class="shot"><a href="gump/questlog.png"><img src="gump/questlog.png" alt="Server Dialogs, questlog" loading="lazy"></a></div>
+    <figcaption>Active Quest Log list.</figcaption>
+  </figure>
+  <figure id="questlog-detail">
+    <div class="shot"><a href="gump/questlog-detail.png"><img src="gump/questlog-detail.png" alt="Server Dialogs, questlog-detail" loading="lazy"></a></div>
+    <figcaption>Quest Log detail view for a single quest.</figcaption>
+  </figure>
+  <figure id="questlog-long">
+    <div class="shot"><a href="gump/questlog-long.png"><img src="gump/questlog-long.png" alt="Server Dialogs, questlog-long" loading="lazy"></a></div>
+    <figcaption>Quest Log showing a long quest description.</figcaption>
+  </figure>
+  <figure id="questlog-objective">
+    <div class="shot"><a href="gump/questlog-objective.png"><img src="gump/questlog-objective.png" alt="Server Dialogs, questlog-objective" loading="lazy"></a></div>
+    <figcaption>Quest Log objectives page.</figcaption>
+  </figure>
+  <figure id="questlog-reward">
+    <div class="shot"><a href="gump/questlog-reward.png"><img src="gump/questlog-reward.png" alt="Server Dialogs, questlog-reward" loading="lazy"></a></div>
+    <figcaption>Quest Log rewards page.</figcaption>
+  </figure>
+  <figure id="repairbench">
+    <div class="shot"><a href="gump/repairbench.png"><img src="gump/repairbench.png" alt="Server Dialogs, repairbench" loading="lazy"></a></div>
+    <figcaption>Repair Bench tool and charge summary.</figcaption>
+  </figure>
+  <figure id="resurrection">
+    <div class="shot"><a href="gump/resurrection.png"><img src="gump/resurrection.png" alt="Server Dialogs, resurrection" loading="lazy"></a></div>
+    <figcaption>Healer resurrection confirmation dialog.</figcaption>
+  </figure>
+  <figure id="resurrection-ankh">
+    <div class="shot"><a href="gump/resurrection-ankh.png"><img src="gump/resurrection-ankh.png" alt="Server Dialogs, resurrection-ankh" loading="lazy"></a></div>
+    <figcaption>Ankh resurrection confirmation dialog.</figcaption>
+  </figure>
+  <figure id="runebook">
+    <div class="shot"><a href="gump/runebook.png"><img src="gump/runebook.png" alt="Server Dialogs, runebook" loading="lazy"></a></div>
+    <figcaption>A runebook listing its runes with one selected.</figcaption>
+  </figure>
+  <figure id="securelevel">
+    <div class="shot"><a href="gump/securelevel.png"><img src="gump/securelevel.png" alt="Server Dialogs, securelevel" loading="lazy"></a></div>
+    <figcaption>House container Set Access security level dialog.</figcaption>
+  </figure>
+  <figure id="selectenchant">
+    <div class="shot"><a href="gump/selectenchant.png"><img src="gump/selectenchant.png" alt="Server Dialogs, selectenchant" loading="lazy"></a></div>
+    <figcaption>Select Enchant option list.</figcaption>
+  </figure>
+  <figure id="titlesmenu">
+    <div class="shot"><a href="gump/titlesmenu.png"><img src="gump/titlesmenu.png" alt="Server Dialogs, titlesmenu" loading="lazy"></a></div>
+    <figcaption>Character Titles Menu first page.</figcaption>
+  </figure>
+  <figure id="titlesmenu-closed">
+    <div class="shot"><a href="gump/titlesmenu-closed.png"><img src="gump/titlesmenu-closed.png" alt="Server Dialogs, titlesmenu-closed" loading="lazy"></a></div>
+    <figcaption>Titles Menu with no active title selected.</figcaption>
+  </figure>
+  <figure id="titlesmenu-page2">
+    <div class="shot"><a href="gump/titlesmenu-page2.png"><img src="gump/titlesmenu-page2.png" alt="Server Dialogs, titlesmenu-page2" loading="lazy"></a></div>
+    <figcaption>Titles Menu second page.</figcaption>
+  </figure>
+  <figure id="titlesmenu-skills">
+    <div class="shot"><a href="gump/titlesmenu-skills.png"><img src="gump/titlesmenu-skills.png" alt="Server Dialogs, titlesmenu-skills" loading="lazy"></a></div>
+    <figcaption>Titles Menu skill-based titles page.</figcaption>
+  </figure>
+  <figure id="vendorbuy">
+    <div class="shot"><a href="gump/vendorbuy.png"><img src="gump/vendorbuy.png" alt="Server Dialogs, vendorbuy" loading="lazy"></a></div>
+    <figcaption>Player vendor purchase confirmation dialog.</figcaption>
+  </figure>
+  <figure id="vendormenu">
+    <div class="shot"><a href="gump/vendormenu.png"><img src="gump/vendormenu.png" alt="Server Dialogs, vendormenu" loading="lazy"></a></div>
+    <figcaption>Player vendor owner management menu.</figcaption>
+  </figure>
+  <figure id="vendorresults">
+    <div class="shot"><a href="gump/vendorresults.png"><img src="gump/vendorresults.png" alt="Server Dialogs, vendorresults" loading="lazy"></a></div>
+    <figcaption>Vendor Search Results item list.</figcaption>
+  </figure>
+  <figure id="vendorresults-many">
+    <div class="shot"><a href="gump/vendorresults-many.png"><img src="gump/vendorresults-many.png" alt="Server Dialogs, vendorresults-many" loading="lazy"></a></div>
+    <figcaption>Vendor Search Results with multiple pages.</figcaption>
+  </figure>
+  <figure id="vendorresults-prices">
+    <div class="shot"><a href="gump/vendorresults-prices.png"><img src="gump/vendorresults-prices.png" alt="Server Dialogs, vendorresults-prices" loading="lazy"></a></div>
+    <figcaption>Vendor Search Results showing formatted gold and platinum prices.</figcaption>
+  </figure>
+  <figure id="vendorresults-selected">
+    <div class="shot"><a href="gump/vendorresults-selected.png"><img src="gump/vendorresults-selected.png" alt="Server Dialogs, vendorresults-selected" loading="lazy"></a></div>
+    <figcaption>Vendor Search Results with an item selected.</figcaption>
+  </figure>
+  <figure id="vendorresults-single">
+    <div class="shot"><a href="gump/vendorresults-single.png"><img src="gump/vendorresults-single.png" alt="Server Dialogs, vendorresults-single" loading="lazy"></a></div>
+    <figcaption>Vendor Search Results showing a single matching item.</figcaption>
+  </figure>
+  <figure id="vendorsearch">
+    <div class="shot"><a href="gump/vendorsearch.png"><img src="gump/vendorsearch.png" alt="Server Dialogs, vendorsearch" loading="lazy"></a></div>
+    <figcaption>Vendor Search filter form.</figcaption>
+  </figure>
+  <figure id="vendorsearch-price">
+    <div class="shot"><a href="gump/vendorsearch-price.png"><img src="gump/vendorsearch-price.png" alt="Server Dialogs, vendorsearch-price" loading="lazy"></a></div>
+    <figcaption>Vendor Search with price filters active.</figcaption>
+  </figure>
+  <figure id="vendorsearch-sort">
+    <div class="shot"><a href="gump/vendorsearch-sort.png"><img src="gump/vendorsearch-sort.png" alt="Server Dialogs, vendorsearch-sort" loading="lazy"></a></div>
+    <figcaption>Vendor Search with sort order options visible.</figcaption>
+  </figure>
+  <figure id="vendorsearch-tall">
+    <div class="shot"><a href="gump/vendorsearch-tall.png"><img src="gump/vendorsearch-tall.png" alt="Server Dialogs, vendorsearch-tall" loading="lazy"></a></div>
+    <figcaption>Vendor Search resized taller to show more criteria.</figcaption>
+  </figure>
+  <figure id="vendorsearching">
+    <div class="shot"><a href="gump/vendorsearching.png"><img src="gump/vendorsearching.png" alt="Server Dialogs, vendorsearching" loading="lazy"></a></div>
+    <figcaption>Vendor Search waiting notice while results load.</figcaption>
+  </figure>
+  <figure id="vendorteleport">
+    <div class="shot"><a href="gump/vendorteleport.png"><img src="gump/vendorteleport.png" alt="Server Dialogs, vendorteleport" loading="lazy"></a></div>
+    <figcaption>Vendor Search map teleport confirmation dialog.</figcaption>
+  </figure>
+  <figure id="virtuepage">
+    <div class="shot"><a href="gump/virtuepage.png"><img src="gump/virtuepage.png" alt="Server Dialogs, virtuepage" loading="lazy"></a></div>
+    <figcaption>Individual Virtue details page.</figcaption>
+  </figure>
+  <figure id="virtues">
+    <div class="shot"><a href="gump/virtues.png"><img src="gump/virtues.png" alt="Server Dialogs, virtues" loading="lazy"></a></div>
+    <figcaption>Virtues status list.</figcaption>
+  </figure>
+  <figure id="virtuewheel">
+    <div class="shot"><a href="gump/virtuewheel.png"><img src="gump/virtuewheel.png" alt="Server Dialogs, virtuewheel" loading="lazy"></a></div>
+    <figcaption>Virtues wheel dialog with buttons for all eight virtues.</figcaption>
+  </figure>
+  <figure id="voidpool">
+    <div class="shot"><a href="gump/voidpool.png"><img src="gump/voidpool.png" alt="Server Dialogs, voidpool" loading="lazy"></a></div>
+    <figcaption>The Void Pool main menu.</figcaption>
+  </figure>
+  <figure id="voidpool-board">
+    <div class="shot"><a href="gump/voidpool-board.png"><img src="gump/voidpool-board.png" alt="Server Dialogs, voidpool-board" loading="lazy"></a></div>
+    <figcaption>The Void Pool scoreboard first page.</figcaption>
+  </figure>
+  <figure id="voidpool-board2">
+    <div class="shot"><a href="gump/voidpool-board2.png"><img src="gump/voidpool-board2.png" alt="Server Dialogs, voidpool-board2" loading="lazy"></a></div>
+    <figcaption>The Void Pool scoreboard second page.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Dialogs open automatically when sent by the server.</li>
+<li>Supported dialogs (listed under <strong>User Settings → Gumps</strong>) open in mongbat-ui's resizable window style. Unchecking a dialog in Settings restores the server's default art immediately.</li>
+<li>Town Crier login greetings and veteran reward popups are suppressed at login. Open veteran rewards manually from your paperdoll menu, the Rewards action, or <code class="notranslate">/rewards</code>.</li>
+<li>Double-click a runebook to open it.</li>
+<li>Right-click any dialog to close it without selecting an option.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Click a button to respond, or select a row and click <strong>Okay</strong> (or double-click the row).</li>
+<li>Use <strong>Previous</strong> and <strong>Next</strong> to page through longer lists.</li>
+<li>In text prompts, type your response and press Enter (or click <strong>Submit</strong>, <strong>Clear</strong>, or <strong>Cancel</strong>).</li>
+<li>In a runebook, select a rune and click a travel button, or click <code class="notranslate">...</code> for additional rune and book options.</li>
+<li>In a moongate or Serpent's Jawbone dialog, select a destination and click <strong>Okay</strong>, or double-click it to travel immediately.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Added custom resizable windows for 31 server dialogs, including Moongate, Serpent's Jawbone, House Menu, Vendor Search, Quest Log, Virtues, Help Menu, Titles Menu, Insurance, Loyalty, Repair Bench, Bank Actions, Tithing, Gate Warning, and confirmation prompts.</li><li>Added a Gumps page in User Settings to turn each custom server dialog on or off individually.</li><li>Changed spell menu pre-selection from a global setting to per-slot and per-macro-step spell choices that answer the menu automatically without flashing.</li><li>Fixed Town Crier login greetings still appearing after a slow loading frame.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Added the Recall that spends one of the book's charges to the runebook.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.2">v1.0.0-beta.2</a></h3><ul><li>Fixed the veteran rewards prompt popping up after a fast travel.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.1">v1.0.0-beta.1</a></h3><ul><li>Added Rewards to the paperdoll's menu, a Rewards action and /rewards to open your veteran rewards.</li><li>Changed the veteran rewards and the Town Crier's greeting to stop popping up at login.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Changed find boxes to sit under their window's title, and text fields to sit on a dark plate.</li><li>Changed a dialog's buttons to sit at the lower right, with the agreeing button on the right.</li><li>Fixed server dialogs flashing when a window draws them itself.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.3">v1.0.0-alpha.3</a></h3><ul><li>Fixed the vendor search's hover staying up.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

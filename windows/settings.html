@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User Settings · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>User Settings</h1>
+<p dir="auto">Configures game options, interface behavior, keybindings, alerts, and custom server dialogs.</p>
+<div class="grid">
+  <figure id="alerts">
+    <div class="shot"><a href="settings/alerts.png"><img src="settings/alerts.png" alt="User Settings, alerts" loading="lazy"></a></div>
+    <figcaption>The Alerts page.</figcaption>
+  </figure>
+  <figure id="chat">
+    <div class="shot"><a href="settings/chat.png"><img src="settings/chat.png" alt="User Settings, chat" loading="lazy"></a></div>
+    <figcaption>The Chat page.</figcaption>
+  </figure>
+  <figure id="framerate-list">
+    <div class="shot"><a href="settings/framerate-list.png"><img src="settings/framerate-list.png" alt="User Settings, framerate-list" loading="lazy"></a></div>
+    <figcaption>The Max Framerate dropdown list.</figcaption>
+  </figure>
+  <figure id="graphics">
+    <div class="shot"><a href="settings/graphics.png"><img src="settings/graphics.png" alt="User Settings, graphics" loading="lazy"></a></div>
+    <figcaption>The Graphics page.</figcaption>
+  </figure>
+  <figure id="gumps">
+    <div class="shot"><a href="settings/gumps.png"><img src="settings/gumps.png" alt="User Settings, gumps" loading="lazy"></a></div>
+    <figcaption>The Gumps page with all custom dialogs enabled.</figcaption>
+  </figure>
+  <figure id="gumps-jawbone-off">
+    <div class="shot"><a href="settings/gumps-jawbone-off.png"><img src="settings/gumps-jawbone-off.png" alt="User Settings, gumps-jawbone-off" loading="lazy"></a></div>
+    <figcaption>The Gumps page with Serpent's Jawbone disabled and the cursor hovering over Moongate.</figcaption>
+  </figure>
+  <figure id="handles">
+    <div class="shot"><a href="settings/handles.png"><img src="settings/handles.png" alt="User Settings, handles" loading="lazy"></a></div>
+    <figcaption>The Object Handles page.</figcaption>
+  </figure>
+  <figure id="input">
+    <div class="shot"><a href="settings/input.png"><img src="settings/input.png" alt="User Settings, input" loading="lazy"></a></div>
+    <figcaption>The Input page.</figcaption>
+  </figure>
+  <figure id="interface">
+    <div class="shot"><a href="settings/interface.png"><img src="settings/interface.png" alt="User Settings, interface" loading="lazy"></a></div>
+    <figcaption>The Interface page.</figcaption>
+  </figure>
+  <figure id="options">
+    <div class="shot"><a href="settings/options.png"><img src="settings/options.png" alt="User Settings, options" loading="lazy"></a></div>
+    <figcaption>The Options page.</figcaption>
+  </figure>
+  <figure id="overhead">
+    <div class="shot"><a href="settings/overhead.png"><img src="settings/overhead.png" alt="User Settings, overhead" loading="lazy"></a></div>
+    <figcaption>The Overhead Text page.</figcaption>
+  </figure>
+  <figure id="sound">
+    <div class="shot"><a href="settings/sound.png"><img src="settings/sound.png" alt="User Settings, sound" loading="lazy"></a></div>
+    <figcaption>The Sound page.</figcaption>
+  </figure>
+  <figure id="system">
+    <div class="shot"><a href="settings/system.png"><img src="settings/system.png" alt="User Settings, system" loading="lazy"></a></div>
+    <figcaption>The System page.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Open <strong>User Settings</strong> from the main menu, your paperdoll menu, or the Settings action.</li>
+<li>Right-click the window to close it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Select a category in the left column, or type in the <strong>Search</strong> box to find settings across all pages.</li>
+<li>Click checkboxes to toggle options, dropdowns to pick values, sliders to adjust ranges, and buttons like <strong>Apply</strong> or <strong>Reset</strong> to run actions.</li>
+<li><strong>Input</strong>: View and rebind client commands, hotbar slots, and macros in one place.</li>
+<li><strong>Chat</strong>: Join a chat channel, or open <strong>Chat Filters</strong> and <strong>Ignored Players</strong>.</li>
+<li><strong>Object Handles</strong>: Add custom nameplate filters, drag handles to reorder them, or click <code class="notranslate">×</code> to remove them.</li>
+<li><strong>Alerts</strong>: Add, edit, reorder, or remove custom overhead and chat alerts.</li>
+<li><strong>Gumps</strong>: Uncheck any server dialog to restore the server's default art immediately.</li>
+<li><strong>System</strong>: Change the UI language, toggle English item names or bug-report logging, adjust Disk Cache size, and reset settings to defaults.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Added a Gumps page in User Settings to turn each custom server dialog on or off individually.</li><li>Added Auto-Open Doors under Settings &gt; Options &gt; Movement to open nearby doors automatically while walking.</li><li>Added bound hotbar slots and macros to the Input page and search results in User Settings so all keybindings can be viewed and rebound in one place.</li><li>Added a System tab to User Settings for Language, English item names, Disk Cache, bug-report logging, and Reset Settings.</li><li>Changed User Settings tabs and sections to group related options more clearly under Graphics, Interface, Sound, Input, Overhead Text, and Chat.</li><li>Fixed Reset Settings switching the client back to the default UI on the next launch or leaving an unapplied UI scale drag in the slider.</li><li>Fixed missing translations for 48 gameplay settings in User Settings.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.4">v1.0.0-beta.4</a></h3><ul><li>Added Draw Items as Icons to the Interface page of User Settings, which draws every item as a painting of its own, in its dye's colours.</li><li>Added an Alerts page to User Settings, for alerts shown over your head or as a line in chat.</li><li>Added your most hurt pet's health and whether you are dead to what a filter or an alert can test.</li><li>Added Full-Screen World to the Interface page of User Settings.</li><li>Removed Lock the Layout from User Settings.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Added Disable Overhead Spellcasting Text to the Chat page of User Settings.</li><li>Added Show Spell Names to the Chat page of User Settings.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.2">v1.0.0-beta.2</a></h3><ul><li>Changed the buttons in User Settings to act when you let go of the mouse button.</li><li>Fixed the press a key prompt in User Settings closing before you press a key.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.1">v1.0.0-beta.1</a></h3><ul><li>Changed list headings to the usual colour, with a line after them.</li><li>Changed long lists, such as the Step List, to open faster.</li><li>Changed the Trade, Change Race, Status, Shop, Spellbook and User Settings windows to give their parts more room.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.5">v1.0.0-alpha.5</a></h3><ul><li>Added a Chat page in Settings with the chat channel, combined repeated messages and the chat options.</li><li>Added a Chat Filters window to hide a message or replace it with your own words.</li><li>Added an Ignored Players window, which holds the ignore lists from the old Filters page.</li><li>Added an Object Handles page in Settings for your own object handle filters, replacing the object handle rows on the Overhead Text page.</li><li>Changed the Channels window into the Channel list on the Chat page in Settings.</li><li>Fixed controls in Settings hanging off the window when it is made narrower.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Added and, or, not, brackets and quoted phrases to every find box.</li><li>Changed the find boxes in Settings, Find a Place and the shop to match words in any order.</li><li>Changed find boxes to sit under their window's title, and text fields to sit on a dark plate.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.3">v1.0.0-alpha.3</a></h3><ul><li>Added the name plate filters Item Only, Hostile, Friends and My pets.</li><li>Added nine languages in Settings: French, German, Spanish, Russian, Brazilian Portuguese, Italian, Polish, Czech and Simplified Chinese.</li><li>Fixed Write a log for bug reports in Settings writing an empty log.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>Hotbars, key bindings and settings carry over between this UI and the default UI.</li><li>Settings come in pages, with a scale for the whole UI.</li><li>For a bug report, turn on Write a log for bug reports, under System on the Options page in Settings. The game then writes logs/lua.log.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

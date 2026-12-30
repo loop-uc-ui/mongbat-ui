@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Container · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Container</h1>
+<p dir="auto">Displays the contents of bags, chests, and corpses.</p>
+<div class="grid">
+  <figure id="backpack-freeform">
+    <div class="shot"><a href="container/backpack-freeform.png"><img src="container/backpack-freeform.png" alt="Container, backpack-freeform" loading="lazy"></a></div>
+    <figcaption>Your backpack in freeform art view.</figcaption>
+  </figure>
+  <figure id="backpack-grid">
+    <div class="shot"><a href="container/backpack-grid.png"><img src="container/backpack-grid.png" alt="Container, backpack-grid" loading="lazy"></a></div>
+    <figcaption>Your backpack in grid view with 31 items.</figcaption>
+  </figure>
+  <figure id="corpse">
+    <div class="shot"><a href="container/corpse.png"><img src="container/corpse.png" alt="Container, corpse" loading="lazy"></a></div>
+    <figcaption>A lizardman's corpse with a Loot All button.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Double-click a bag, container, or corpse to open it.</li>
+<li>Press your backpack key or use the Backpack action to open your backpack.</li>
+<li>Right-click the window to close it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Double-click an item to use it, or hover over it to inspect its properties.</li>
+<li>Drag items into empty slots to move them; Ctrl+drag a stack to split off a single item.</li>
+<li>Type in the search box to filter items (supports <code class="notranslate">or</code>, <code class="notranslate">-</code>, parentheses, and quotes).</li>
+<li>Click <strong>Loot All</strong> to move all items from a corpse to your backpack, or Shift+right-click a corpse item to loot it individually.</li>
+<li>Click <strong>Take</strong> to move all items matching your search to your backpack.</li>
+<li>Click <strong>Organize</strong> to sort items using your active Organizer profile.</li>
+<li>Click the view toggle at the top right to switch between grid view and freeform art view.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Fixed freeform bags not updating immediately when items move in or out, nested bags cascading off-screen, and redundant property rereads when opening bags.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.5">v1.0.0-beta.5</a></h3><ul><li>Changed every item picture drawn by Draw Items as Icons to a softer, painted style.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.4">v1.0.0-beta.4</a></h3><ul><li>Added Draw Items as Icons to the Interface page of User Settings, which draws every item as a painting of its own, in its dye's colours.</li><li>Changed bags, the jewelry box, the paperdoll and hotbar slots to set each item on a lighter square.</li><li>Changed logins and reloads to open only the backpack again, and only if it was left open.</li><li>Fixed closed containers opening again at the next login.</li><li>Fixed an undyed item taking the dye of an item drawn before it in the same slot.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Removed the Narrower and Wider menu from containers.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.5">v1.0.0-alpha.5</a></h3><ul><li>Changed a container's search to look only in that container.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Added and, or, not, brackets and quoted phrases to every find box.</li><li>Added a weapon's two abilities to its tooltip, and finding a weapon in a bag by an ability's name.</li><li>Changed find boxes to sit under their window's title, and text fields to sit on a dark plate.</li><li>Changed large containers, such as a corpse others are looting, to open and empty faster.</li><li>Fixed a bag's item count keeping the old number after the server moved an item out.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.3">v1.0.0-alpha.3</a></h3><ul><li>Changed containers to keep each item in its own slot, as the default UI does.</li><li>Changed the container's View button to show a pouch for the freeform view.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.2">v1.0.0-alpha.2</a></h3><ul><li>Added an item count to a container's lower right corner, with the most it can hold.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>Containers show a grid of items or the bag's own picture, a find box that searches the bags inside it, and Loot All on a corpse.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

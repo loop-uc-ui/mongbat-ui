@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Bar · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Health Bar</h1>
+<p dir="auto">Floating health bar for an individual creature or player.</p>
+<div class="grid">
+  <figure id="cursed">
+    <div class="shot"><a href="mobilebar/cursed.png"><img src="mobilebar/cursed.png" alt="Health Bar, cursed" loading="lazy"></a></div>
+    <figcaption>A health bar for a cursed orc brute.</figcaption>
+  </figure>
+  <figure id="hurt">
+    <div class="shot"><a href="mobilebar/hurt.png"><img src="mobilebar/hurt.png" alt="Health Bar, hurt" loading="lazy"></a></div>
+    <figcaption>Three floating health bars over the game world.</figcaption>
+  </figure>
+  <figure id="poisoned-pet">
+    <div class="shot"><a href="mobilebar/poisoned-pet.png"><img src="mobilebar/poisoned-pet.png" alt="Health Bar, poisoned-pet" loading="lazy"></a></div>
+    <figcaption>A health bar for a poisoned pet.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Drag a creature directly from the world or drag its nameplate to pull out its health bar.</li>
+<li>Hold <strong>Shift</strong> and drag a selection box over the ground to pull out health bars for all creatures inside.</li>
+<li>Right-click a bar to close it, or use <strong>Close all health bars</strong> to clear all of them.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Click to target, double-click to open the paperdoll, or drag to reposition.</li>
+<li>Ctrl+click to choose a quick-cast spell; Shift+click to cast it on that mobile.</li>
+<li>Drop an item onto the bar to give it to the mobile.</li>
+<li>Shift+right-click to open the server context menu for that mobile.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.4">v1.0.0-beta.4</a></h3><ul><li>Fixed a parked health bar staying up and reading Target after its mobile had gone.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.1">v1.0.0-beta.1</a></h3><ul><li>Fixed Shift+drag over the ground not drawing its box after you hover over items.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.5">v1.0.0-alpha.5</a></h3><ul><li>Added Shift+drag of a box over the ground to pull out a health bar for each creature inside it.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Changed a creature's or player's name in a tooltip to show in its notoriety colour.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>The docks list nearby creatures as health bars, in tabs for everyone, the friendly, the hostile and your pets.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

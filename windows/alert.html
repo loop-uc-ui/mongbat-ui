@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alert · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Alert</h1>
+<p dir="auto">Displays custom warnings above your character or in chat when a condition becomes true.</p>
+<div class="grid">
+  <figure id="overhead">
+    <div class="shot"><a href="alert/overhead.png"><img src="alert/overhead.png" alt="Alert, overhead" loading="lazy"></a></div>
+    <figcaption>Low health and poison alerts shown above a character who just spoke.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Open <strong>User Settings → Alerts</strong> to add, edit, or reorder alerts.</li>
+<li>Use the <strong>Alert</strong> action or type <code class="notranslate">/alert</code> in chat to toggle all alerts on or off.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Each alert fires once when its condition becomes true, and resets once the condition becomes false.</li>
+<li>Type a label in the <strong>Add an alert</strong> box and enter its condition beside it (for example, <code class="notranslate">self.health &lt; 35%</code>).</li>
+<li>Choose <strong>Overhead</strong> to display the alert above your character, or <strong>System</strong> to print it in chat.</li>
+<li>Drag an alert's handle to reorder it, or click the <code class="notranslate">×</code> button to remove it.</li>
+<li>Built-in presets include Low health, Poisoned, Cursed, Paralyzed, and Pet hurt.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Fixed alerts showing while dead, sticking in the top-left corner at login before player status loads, or waiting for another event after editing a rule.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.4">v1.0.0-beta.4</a></h3><ul><li>Added an Alerts page to User Settings, for alerts shown over your head or as a line in chat.</li><li>Added ready-made alerts for Low health, Poisoned, Cursed, Paralyzed and Pet hurt.</li><li>Added your most hurt pet's health and whether you are dead to what a filter or an alert can test.</li><li>Changed the Alert action and /alert to turn every alert off or on.</li><li>Removed the red danger banner at the top of the screen.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Fixed the alert banner's words staying in English.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

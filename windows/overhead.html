@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Names and Speech Over Heads · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Names and Speech Over Heads</h1>
+<p dir="auto">Displays character names and spoken chat lines above mobiles in the game world.</p>
+<div class="grid">
+  <figure id="name">
+    <div class="shot"><a href="overhead/name.png"><img src="overhead/name.png" alt="Names and Speech Over Heads, name" loading="lazy"></a></div>
+    <figcaption>A creature's red nameplate overhead.</figcaption>
+  </figure>
+  <figure id="own-speech">
+    <div class="shot"><a href="overhead/own-speech.png"><img src="overhead/own-speech.png" alt="Names and Speech Over Heads, own-speech" loading="lazy"></a></div>
+    <figcaption>Your own spoken text above your character.</figcaption>
+  </figure>
+  <figure id="speech">
+    <div class="shot"><a href="overhead/speech.png"><img src="overhead/speech.png" alt="Names and Speech Over Heads, speech" loading="lazy"></a></div>
+    <figcaption>A name with a single line of speech above it.</figcaption>
+  </figure>
+  <figure id="two-lines">
+    <div class="shot"><a href="overhead/two-lines.png"><img src="overhead/two-lines.png" alt="Names and Speech Over Heads, two-lines" loading="lazy"></a></div>
+    <figcaption>A name with two lines of speech above it.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Names appear automatically when mobiles enter view; speech appears when someone talks and fades out automatically.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Configure <strong>Show Names</strong>, <strong>Overhead Chat</strong>, <strong>Overhead Chat Fade Delay</strong>, and spell text options under <strong>User Settings → Overhead Text</strong>.</li>
+<li>Press the client's All Names key to briefly show all nearby names.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Fixed alerts showing while dead, sticking in the top-left corner at login before player status loads, or waiting for another event after editing a rule.</li><li>Fixed overhead alerts and speech lines staying visible after finishing their fade animation.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.4">v1.0.0-beta.4</a></h3><ul><li>Added an Alerts page to User Settings, for alerts shown over your head or as a line in chat.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Added Disable Overhead Spellcasting Text to the Chat page of User Settings.</li><li>Added Show Spell Names to the Chat page of User Settings.</li><li>Fixed a curly quote in a chat line drawing as a stray mark, and an accented letter being dropped.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

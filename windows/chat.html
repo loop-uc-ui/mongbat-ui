@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Chat</h1>
+<p dir="auto">Displays chat channels and system messages in tabbed logs.</p>
+<div class="grid">
+  <figure id="journal">
+    <div class="shot"><a href="chat/journal.png"><img src="chat/journal.png" alt="Chat, journal" loading="lazy"></a></div>
+    <figcaption>The Journal tab with color-coded channels.</figcaption>
+  </figure>
+  <figure id="tab-apart">
+    <div class="shot"><a href="chat/tab-apart.png"><img src="chat/tab-apart.png" alt="Chat, tab-apart" loading="lazy"></a></div>
+    <figcaption>The Guild tab detached into its own window.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Opens automatically when you enter the game.</li>
+<li>Press your chat key or use the Chat Log action to show or hide it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Click a tab to switch views.</li>
+<li>Right-click a tab to configure its channels, or to add, rename, remove, or detach tabs.</li>
+<li>Click a message to target the speaker.</li>
+<li>Double-click a message to open the speaker's paperdoll.</li>
+<li>Shift+click a message to pull out the speaker's health bar.</li>
+<li>Shift+right-click a message to open the speaker's context menu.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Changed User Settings tabs and sections to group related options more clearly under Graphics, Interface, Sound, Input, Overhead Text, and Chat.</li><li>Fixed slash commands starting with /cast or /skill followed immediately by another character being treated as action commands.</li><li>Fixed hover highlights on wrapped chat messages sticking when scrolled out of view, and fixed right-clicking a list panel's reorder handle or empty scroll area not closing the panel.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Fixed a curly quote in a chat line drawing as a stray mark, and an accented letter being dropped.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.2">v1.0.0-beta.2</a></h3><ul><li>Fixed the chat not opening at its newest line or staying there as lines arrive.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.1">v1.0.0-beta.1</a></h3><ul><li>Changed right-click on a tab to open its menu without Shift.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.5">v1.0.0-alpha.5</a></h3><ul><li>Added clicking a chat line to target the speaker, double-clicking to use them, and Shift+clicking to pull out their health bar.</li><li>Removed the chat's menu and the Global Chat friends window. A channel's shortcut switches channels.</li><li>Fixed the chat losing new lines once its log grew long.</li><li>Fixed chat lines losing their colour until the pointer passed over them.</li><li>Fixed the chat window following the pointer after a click on a channel mark.</li><li>Fixed the chat showing no lines after the interface reloads.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>The chat has a menu for channels, Global Chat friends and ignore lists.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

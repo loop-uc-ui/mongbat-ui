@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Target · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Target</h1>
+<p dir="auto">Displays your currently targeted creature, player, or item.</p>
+<div class="grid">
+  <figure id="corpse">
+    <div class="shot"><a href="target/corpse.png"><img src="target/corpse.png" alt="Target, corpse" loading="lazy"></a></div>
+    <figcaption>An orc brute's corpse.</figcaption>
+  </figure>
+  <figure id="creature">
+    <div class="shot"><a href="target/creature.png"><img src="target/creature.png" alt="Target, creature" loading="lazy"></a></div>
+    <figcaption>A hostile mongbat six tiles away.</figcaption>
+  </figure>
+  <figure id="long-name">
+    <div class="shot"><a href="target/long-name.png"><img src="target/long-name.png" alt="Target, long-name" loading="lazy"></a></div>
+    <figcaption>A knight whose name is truncated.</figcaption>
+  </figure>
+  <figure id="pet">
+    <div class="shot"><a href="target/pet.png"><img src="target/pet.png" alt="Target, pet" loading="lazy"></a></div>
+    <figcaption>A pet with quick command buttons.</figcaption>
+  </figure>
+  <figure id="poisoned-pet">
+    <div class="shot"><a href="target/poisoned-pet.png"><img src="target/poisoned-pet.png" alt="Target, poisoned-pet" loading="lazy"></a></div>
+    <figcaption>The same pet while poisoned.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Appears automatically when you have a target and hides when your target is cleared.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Click the bar to re-target, double-click to open the paperdoll, or drop an item on it to give it.</li>
+<li>Ctrl+click to choose a quick-cast spell; Shift+click to cast it on the target.</li>
+<li>Shift+right-click to open the server context menu, or click pet command buttons directly.</li>
+<li>Hover over the window to view a targeted item's properties.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Changed a creature's or player's name in a tooltip to show in its notoriety colour.</li><li>Fixed an empty border around the pictures in Macros, the Step Editor and the Target window.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>The target window shows the target's health and distance, with command buttons for your pets.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

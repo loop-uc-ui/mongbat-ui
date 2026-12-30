@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paperdoll · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Paperdoll</h1>
+<p dir="auto">Displays your character's equipped gear, abilities, and shortcuts.</p>
+<div class="grid">
+  <figure id="dragged">
+    <div class="shot"><a href="paperdoll/dragged.png"><img src="paperdoll/dragged.png" alt="Paperdoll, dragged" loading="lazy"></a></div>
+    <figcaption>Your paperdoll resized larger.</figcaption>
+  </figure>
+  <figure id="enhanced">
+    <div class="shot"><a href="paperdoll/enhanced.png"><img src="paperdoll/enhanced.png" alt="Paperdoll, enhanced" loading="lazy"></a></div>
+    <figcaption>Portrait view with enhanced paperdoll art.</figcaption>
+  </figure>
+  <figure id="gear">
+    <div class="shot"><a href="paperdoll/gear.png"><img src="paperdoll/gear.png" alt="Paperdoll, gear" loading="lazy"></a></div>
+    <figcaption>Your paperdoll in grid gear view.</figcaption>
+  </figure>
+  <figure id="other-character">
+    <div class="shot"><a href="paperdoll/other-character.png"><img src="paperdoll/other-character.png" alt="Paperdoll, other-character" loading="lazy"></a></div>
+    <figcaption>Another player's paperdoll.</figcaption>
+  </figure>
+  <figure id="picture">
+    <div class="shot"><a href="paperdoll/picture.png"><img src="paperdoll/picture.png" alt="Paperdoll, picture" loading="lazy"></a></div>
+    <figcaption>Your paperdoll in character portrait view.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Press your Character Window key or use the Paperdoll action for your own paperdoll.</li>
+<li>Double-click another character or a party bar entry to inspect theirs.</li>
+<li>Right-click the window to close it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Hover over gear to inspect properties, double-click to use, or drag items on/off to equip and unequip.</li>
+<li>Click the view toggle to switch between gear view and portrait view.</li>
+<li>Click <code class="notranslate">...</code> for a menu of UI windows (including <strong>Rewards</strong> when veteran rewards are available).</li>
+<li>Click the War/Peace icon to toggle war mode, double-click ability icons to arm them (or drag them to a hotbar), and click the backpack icon to open your backpack.</li>
+<li>Shift+right-click an equipped item to open its context menu.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Fixed another character's resized paperdoll not recalculating its zoom height when its backpack loads late.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.5">v1.0.0-beta.5</a></h3><ul><li>Changed every item picture drawn by Draw Items as Icons to a softer, painted style.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.4">v1.0.0-beta.4</a></h3><ul><li>Added Draw Items as Icons to the Interface page of User Settings, which draws every item as a painting of its own, in its dye's colours.</li><li>Changed bags, the jewelry box, the paperdoll and hotbar slots to set each item on a lighter square.</li><li>Fixed a two-handed weapon showing in the paperdoll's Left Hand square.</li><li>Fixed an undyed item taking the dye of an item drawn before it in the same slot.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Changed the Paperdoll to show an armed weapon ability's icon in red, with no green border.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.2">v1.0.0-beta.2</a></h3><ul><li>Fixed a worn piece's wear on the Paperdoll not changing when the piece is repaired.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.1">v1.0.0-beta.1</a></h3><ul><li>Added Rewards to the paperdoll's menu, a Rewards action and /rewards to open your veteran rewards.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Changed a creature's or player's name in a tooltip to show in its notoriety colour.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.2">v1.0.0-alpha.2</a></h3><ul><li>Fixed an item let go on a paperdoll's backpack square being worn instead of going into your backpack.</li><li>Fixed an item dragged onto a paperdoll or a trade window staying on the cursor until you clicked again.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>The paperdoll has a gear view and a picture view, with your backpack, war square and special abilities along its foot.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

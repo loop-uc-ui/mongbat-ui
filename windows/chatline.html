@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat Line · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Chat Line</h1>
+<p dir="auto">The text input bar for chat messages and slash commands.</p>
+<div class="grid">
+  <figure id="say">
+    <div class="shot"><a href="chatline/say.png"><img src="chatline/say.png" alt="Chat Line, say" loading="lazy"></a></div>
+    <figcaption>The chat input set to Say with no text entered.</figcaption>
+  </figure>
+  <figure id="typed">
+    <div class="shot"><a href="chatline/typed.png"><img src="chatline/typed.png" alt="Chat Line, typed" loading="lazy"></a></div>
+    <figcaption>The chat input with &quot;good morning&quot; typed.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Appears automatically whenever the Chat window is open.</li>
+<li>Press your chat key to focus the input, and press Escape twice to leave it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Type a message and press Enter to send it.</li>
+<li>Press Shift+Up or Shift+Down to cycle through previously sent lines.</li>
+<li>Prefix a line with a channel shortcut (such as <code class="notranslate">/p</code> for Party) to switch channels.</li>
+<li>Type a window command (such as <code class="notranslate">/map</code>) to toggle that window.</li>
+<li>Type <code class="notranslate">/cast</code> or <code class="notranslate">/skill</code> followed by a name to cast a spell or use a skill.</li>
+<li>Type <code class="notranslate">/logout</code> or <code class="notranslate">/exit</code> to log out or quit the game.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Fixed slash commands starting with /cast or /skill followed immediately by another character being treated as action commands.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.5">v1.0.0-alpha.5</a></h3><ul><li>Added /cast and /skill in chat.</li><li>Removed the chat's menu and the Global Chat friends window. A channel's shortcut switches channels.</li><li>Changed the lines you typed to be kept in the client's memory, not in your character file.</li><li>Fixed /w answering that it is an unknown command.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.2">v1.0.0-alpha.2</a></h3><ul><li>Added chat line commands that open or close a window, such as /status, /paperdoll, /backpack, /skills, /map and /settings.</li><li>Added /logout and /exit on the chat line to log out or leave the game without asking.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>The chat has a menu for channels, Global Chat friends and ignore lists.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Name Plates · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Name Plates</h1>
+<p dir="auto">Displays floating nameplates over nearby items and creatures.</p>
+<div class="grid">
+  <figure id="filter">
+    <div class="shot"><a href="handle/filter.png"><img src="handle/filter.png" alt="Name Plates, filter" loading="lazy"></a></div>
+    <figcaption>The filter list active, showing only the vendor's nameplate.</figcaption>
+  </figure>
+  <figure id="guildmate">
+    <div class="shot"><a href="handle/guildmate.png"><img src="handle/guildmate.png" alt="Name Plates, guildmate" loading="lazy"></a></div>
+    <figcaption>A green nameplate over a guildmate.</figcaption>
+  </figure>
+  <figure id="hostile">
+    <div class="shot"><a href="handle/hostile.png"><img src="handle/hostile.png" alt="Name Plates, hostile" loading="lazy"></a></div>
+    <figcaption>A red nameplate over a hostile creature.</figcaption>
+  </figure>
+  <figure id="innocent">
+    <div class="shot"><a href="handle/innocent.png"><img src="handle/innocent.png" alt="Name Plates, innocent" loading="lazy"></a></div>
+    <figcaption>A blue nameplate over an innocent character.</figcaption>
+  </figure>
+  <figure id="item">
+    <div class="shot"><a href="handle/item.png"><img src="handle/item.png" alt="Name Plates, item" loading="lazy"></a></div>
+    <figcaption>A nameplate over a forge.</figcaption>
+  </figure>
+  <figure id="long-name">
+    <div class="shot"><a href="handle/long-name.png"><img src="handle/long-name.png" alt="Name Plates, long-name" loading="lazy"></a></div>
+    <figcaption>A truncated nameplate for a long name.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Hold <strong>Ctrl+Shift</strong> to show nameplates; release to hide them.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Scroll the mouse wheel or click a filter to change which objects appear.</li>
+<li>Click a creature's nameplate to target it, or drag it to pull out its health bar.</li>
+<li>Drag an item's nameplate to pick the item up.</li>
+<li>Double-click a nameplate to use the object, or hover over it to view its properties.</li>
+<li>Right-click a nameplate to dismiss it.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Fixed switching back to the default UI not restoring the client's previous object-handle limit.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.2">v1.0.0-beta.2</a></h3><ul><li>Changed an item's name plate to go away when you pick the item up.</li><li>Fixed the Corpses filter showing no name plates.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.5">v1.0.0-alpha.5</a></h3><ul><li>Added an Object Handles page in Settings for your own object handle filters, replacing the object handle rows on the Overhead Text page.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Changed a creature's or player's name in a tooltip to show in its notoriety colour.</li><li>Changed the name plate filter list to look like a menu, titled Object Handles.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.3">v1.0.0-alpha.3</a></h3><ul><li>Added a list of filters that shows while you hold Ctrl and Shift for the name plates. Your choice is saved.</li><li>Added the name plate filters Item Only, Hostile, Friends and My pets.</li><li>Fixed a name plate's hover repeating the name already on the plate.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotbar · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Hotbar</h1>
+<p dir="auto">Holds actions, spells, items, and macros triggered by click or keybind.</p>
+<div class="grid">
+  <figure id="archer">
+    <div class="shot"><a href="hotbar/archer.png"><img src="hotbar/archer.png" alt="Hotbar, archer" loading="lazy"></a></div>
+    <figcaption>A 12-slot hotbar configured for an archer.</figcaption>
+  </figure>
+  <figure id="first-bar">
+    <div class="shot"><a href="hotbar/first-bar.png"><img src="hotbar/first-bar.png" alt="Hotbar, first-bar" loading="lazy"></a></div>
+    <figcaption>The default empty bar for a new character.</figcaption>
+  </figure>
+  <figure id="in-use">
+    <div class="shot"><a href="hotbar/in-use.png"><img src="hotbar/in-use.png" alt="Hotbar, in-use" loading="lazy"></a></div>
+    <figcaption>A hotbar in combat with a spell casting and a potion on cooldown.</figcaption>
+  </figure>
+  <figure id="new-character">
+    <div class="shot"><a href="hotbar/new-character.png"><img src="hotbar/new-character.png" alt="Hotbar, new-character" loading="lazy"></a></div>
+    <figcaption>The default shortcut bar given to a new character.</figcaption>
+  </figure>
+  <figure id="one-button">
+    <div class="shot"><a href="hotbar/one-button.png"><img src="hotbar/one-button.png" alt="Hotbar, one-button" loading="lazy"></a></div>
+    <figcaption>A single-slot hotbar.</figcaption>
+  </figure>
+  <figure id="pet-commands">
+    <div class="shot"><a href="hotbar/pet-commands.png"><img src="hotbar/pet-commands.png" alt="Hotbar, pet-commands" loading="lazy"></a></div>
+    <figcaption>A hotbar with eight pet commands.</figcaption>
+  </figure>
+  <figure id="shortcuts">
+    <div class="shot"><a href="hotbar/shortcuts.png"><img src="hotbar/shortcuts.png" alt="Hotbar, shortcuts" loading="lazy"></a></div>
+    <figcaption>A window shortcut bar with two keybinds assigned.</figcaption>
+  </figure>
+  <figure id="six-across">
+    <div class="shot"><a href="hotbar/six-across.png"><img src="hotbar/six-across.png" alt="Hotbar, six-across" loading="lazy"></a></div>
+    <figcaption>A 6-slot horizontal hotbar.</figcaption>
+  </figure>
+  <figure id="stock-menu-bar">
+    <div class="shot"><a href="hotbar/stock-menu-bar.png"><img src="hotbar/stock-menu-bar.png" alt="Hotbar, stock-menu-bar" loading="lazy"></a></div>
+    <figcaption>The default UI's menu bar.</figcaption>
+  </figure>
+  <figure id="three-upright">
+    <div class="shot"><a href="hotbar/three-upright.png"><img src="hotbar/three-upright.png" alt="Hotbar, three-upright" loading="lazy"></a></div>
+    <figcaption>A 3-slot vertical hotbar.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Hotbars open automatically when you log in.</li>
+<li>Shift+right-click the edge of a bar and choose <strong>New Hotbar</strong> to create one, or <strong>Destroy Hotbar</strong> to delete it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Click a slot or press its keybind to activate it.</li>
+<li>Drag actions or items onto a slot to assign them, or between slots to rearrange them.</li>
+<li>Drag an action off the bar and release it outside any slot to clear it.</li>
+<li>Drag an empty slot to move the bar, or hover over a slot to inspect its action.</li>
+<li>Shift+right-click a slot to set its keybind, target mode, or spell menu choice.</li>
+<li>Shift+right-click the edge of a bar to rename, lock, color, resize, or rotate it vertically.</li>
+<li>Locking a bar prevents accidental dragging or removing actions.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Added bound hotbar slots and macros to the Input page and search results in User Settings so all keybindings can be viewed and rebound in one place.</li><li>Changed spell menu pre-selection from a global setting to per-slot and per-macro-step spell choices that answer the menu automatically without flashing.</li><li>Fixed resizing or rotating a hotbar dropping the bar window, and fixed creating a new hotbar after deleting one.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.5">v1.0.0-beta.5</a></h3><ul><li>Changed every item picture drawn by Draw Items as Icons to a softer, painted style.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.4">v1.0.0-beta.4</a></h3><ul><li>Added Draw Items as Icons to the Interface page of User Settings, which draws every item as a painting of its own, in its dye's colours.</li><li>Added Lock Hotbar and Unlock Hotbar to each hotbar's menu.</li><li>Changed bags, the jewelry box, the paperdoll and hotbar slots to set each item on a lighter square.</li><li>Changed hotbars to remove an action that is dragged off and let go anywhere but a slot.</li><li>Fixed an item dragged off a hotbar not showing on the cursor.</li><li>Fixed an undyed item taking the dye of an item drawn before it in the same slot.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Added a red tint to a hotbar slot while its weapon ability is armed.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.2">v1.0.0-beta.2</a></h3><ul><li>Fixed a bandage slot on the Hotbar firing while your last bandage is still healing.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.3">v1.0.0-alpha.3</a></h3><ul><li>Fixed a hotbar slot not showing its countdown for an item used by type, such as a potion, or for a hued item.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>Hotbars, key bindings and settings carry over between this UI and the default UI.</li><li>Hotbar slots show how many of an item you carry and the wait after a potion or a bandage. Hotbars move by dragging an empty slot.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

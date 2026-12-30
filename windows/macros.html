@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macros · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Macros</h1>
+<p dir="auto">Creates, edits, and runs multi-step macros and scripts.</p>
+<div class="grid">
+  <figure id="empty">
+    <div class="shot"><a href="macros/empty.png"><img src="macros/empty.png" alt="Macros, empty" loading="lazy"></a></div>
+    <figcaption>The Macros window before any macros have been created.</figcaption>
+  </figure>
+  <figure id="five">
+    <div class="shot"><a href="macros/five.png"><img src="macros/five.png" alt="Macros, five" loading="lazy"></a></div>
+    <figcaption>Five macros with &quot;Heal myself&quot; selected and its steps visible.</figcaption>
+  </figure>
+  <figure id="script">
+    <div class="shot"><a href="macros/script.png"><img src="macros/script.png" alt="Macros, script" loading="lazy"></a></div>
+    <figcaption>The same macro in Script mode with a syntax error on the last line.</figcaption>
+  </figure>
+  <figure id="suggest">
+    <div class="shot"><a href="macros/suggest.png"><img src="macros/suggest.png" alt="Macros, suggest" loading="lazy"></a></div>
+    <figcaption>Autocomplete suggestions while typing a script line.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Open <strong>Macros</strong> from the main menu, your paperdoll menu, or the Macros action.</li>
+<li>Right-click the window to close it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Click <strong>Create</strong> to add a new macro, or select one from the left column.</li>
+<li>Click <strong>Run</strong> to execute the selected macro. When a <strong>Forever</strong> macro is looping, <strong>Run</strong> changes to <strong>Stop</strong> so you can stop it after the current step finishes.</li>
+<li>Click the macro's icon to change it, or click the key button to assign a hotkey.</li>
+<li>Set <strong>Repeat</strong> to <strong>Once</strong>, <strong>2 to 10 times</strong>, or <strong>Forever</strong> (Forever loops require a wait step and stop if you change Repeat or edit the macro).</li>
+<li>Click <strong>Rename</strong> or <strong>Delete</strong> to manage the macro.</li>
+<li>Click <strong>Add a step</strong> to append an action, click a step to edit its action or conditions, drag a step's handle to reorder it, or click <code class="notranslate">×</code> to remove it.</li>
+<li>Drag a macro (or its icon) onto a hotbar slot to bind it.</li>
+<li>Click <strong>Script</strong> to edit the macro as plain text.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.6">v1.0.0-beta.6</a></h3><ul><li>Added a Forever option to the Repeat dropdown in Macros, with the Run button changing to Stop while a macro loops.</li><li>Added bound hotbar slots and macros to the Input page and search results in User Settings so all keybindings can be viewed and rebound in one place.</li><li>Changed spell menu pre-selection from a global setting to per-slot and per-macro-step spell choices that answer the menu automatically without flashing.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.3">v1.0.0-beta.3</a></h3><ul><li>Added dragging the chosen macro's picture in the Macros window onto a hotbar slot.</li></ul>
+<h3><a href="../releases.html#v1.0.0-beta.1">v1.0.0-beta.1</a></h3><ul><li>Changed the rows that add something to have a plus in front.</li><li>Changed long lists, such as the Step List, to open faster.</li><li>Changed the Organizer's mode and the Change Race window's styles to drop-downs, and Repeat in the Macros window to a tick box.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.5">v1.0.0-alpha.5</a></h3><ul><li>Changed the script suggestions to show every match, with Tab to move through them and Enter to take one.</li><li>Changed one-word names in a macro script to need no quotes.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Fixed the Macros window refusing changes to a macro with an equip, arm or harvest step.</li><li>Fixed the step list changing the wrong step after the macro moved its steps.</li><li>Fixed a step changed to a bandage losing its aim at you.</li><li>Fixed the script view emptying a Command step's text.</li><li>Fixed an empty border around the pictures in Macros, the Step Editor and the Target window.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.3">v1.0.0-alpha.3</a></h3><ul><li>Added conditions to a macro's steps, and a step editor that opens when you click a step.</li><li>Added an Add a step list of every action a step can be, with a find box.</li><li>Added a Script button that shows a macro as a script. The Scripting page of the site lists what a script can say.</li><li>Added suggestions under the line you type in a macro script, and testing a buff by its name as one word, such as self.isBuffDivineFury.</li><li>Added a dotted handle to move a step or a script line, and a dimmed Add a step under the last step.</li><li>Added a Run button to the Macros window.</li><li>Added use &quot;Bandage&quot; on self, under Items in the Add a step list, which lets the rest of the macro run.</li><li>Changed the button that removes a step, a script line or a test to show a cross, and the shop row's quantity button to show a number sign, each with a hover.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.1">v1.0.0-alpha.1</a></h3><ul><li>Macros are edited beside their list.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>

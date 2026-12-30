@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step Editor · mongbat-ui</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar"><nav>
+  <a class="name" href="../index.html">mongbat-ui</a>
+  <a href="../index.html">Home</a>
+  <a href="../windows/index.html" aria-current="page">Windows</a>
+  <a href="../scripting.html">Scripting</a>
+  <a href="../releases.html">Releases</a>
+  <a href="https://github.com/loop-uc-ui/mongbat-ui">GitHub</a>
+</nav></header>
+<main>
+<p><a href="index.html">Windows</a></p>
+<h1>Step Editor</h1>
+<p dir="auto">Configures the action, target, spell choice, and conditions for a single macro step.</p>
+<div class="grid">
+  <figure id="conditions">
+    <div class="shot"><a href="stepeditor/conditions.png"><img src="stepeditor/conditions.png" alt="Step Editor, conditions" loading="lazy"></a></div>
+    <figcaption>A Greater Heal step conditioned on low health and Bless being inactive.</figcaption>
+  </figure>
+  <figure id="script">
+    <div class="shot"><a href="stepeditor/script.png"><img src="stepeditor/script.png" alt="Step Editor, script" loading="lazy"></a></div>
+    <figcaption>A step displaying its condition as a script expression.</figcaption>
+  </figure>
+</div>
+<h2 dir="auto">Opening it</h2>
+<ul dir="auto">
+<li>Click any step in the <strong>Macros</strong> window, or add a new step from the <strong>Step List</strong>.</li>
+<li>Right-click the window to close it.</li>
+</ul>
+<h2 dir="auto">Using it</h2>
+<ul dir="auto">
+<li>Click <strong>Change</strong> to pick a different action, or choose the target mode and spell-menu choice if applicable.</li>
+<li>Enter chat text for speech steps or duration in seconds for wait steps.</li>
+<li>Choose whether the step runs always, when all conditions match, or when any condition matches.</li>
+<li>Click <strong>Add a test</strong> to add a condition, <code class="notranslate">×</code> to remove a condition, or <strong>Delete</strong> to remove the step.</li>
+</ul>
+<h2>Changes</h2>
+<h3><a href="../releases.html#v1.0.0-beta.1">v1.0.0-beta.1</a></h3><ul><li>Changed the Step Editor's Target box to offer the same choices as the step's menu.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.4">v1.0.0-alpha.4</a></h3><ul><li>Changed find boxes to sit under their window's title, and text fields to sit on a dark plate.</li><li>Fixed the Macros window refusing changes to a macro with an equip, arm or harvest step.</li><li>Fixed an empty border around the pictures in Macros, the Step Editor and the Target window.</li></ul>
+<h3><a href="../releases.html#v1.0.0-alpha.3">v1.0.0-alpha.3</a></h3><ul><li>Added conditions to a macro's steps, and a step editor that opens when you click a step.</li><li>Changed the button that removes a step, a script line or a test to show a cross, and the shop row's quantity button to show a number sign, each with a hover.</li></ul>
+</main>
+<footer>Pictures drawn from commit 85c263a4a on 2026-12-30. Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online Games.</footer>
+</body>
+</html>
