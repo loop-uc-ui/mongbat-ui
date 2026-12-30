@@ -1,28 +1,24 @@
 ---
 name: Bug report
-about: Something does not work, or does not look right
+about: Report a bug or visual issue
 labels: bug
 ---
 
 ## What happened
 
-## What you expected
+## Expected behavior
 
-## Steps to do it again
+## Steps to reproduce
 
 ## Release and build
 
-The release is the tag in the name of the zip file you installed, for example
-`v1.0.0-beta.1`.
+- **Release**: The tag from the zip filename you installed (for example, `v1.0.0-beta.6`).
+- **Build**: The `build=` line near the top of `logs/lua.log`.
 
-The build is the line that holds `build=` in the client's `logs/lua.log`.
+## Client log
 
-## Log
-
-Attach the client's `logs/lua.log` as a file. Drag it in, and do not paste it.
-Copy it before you start the client again, because the client rewrites it at
-every start.
+Attach `logs/lua.log` directly as a file (do not paste it, as it is UTF-16 encoded). Copy the file before restarting the client, since it is overwritten on every launch.
 
 ## Screenshot
 
-If the problem is about how something looks, add a screenshot.
+If the issue is visual, attach a screenshot.

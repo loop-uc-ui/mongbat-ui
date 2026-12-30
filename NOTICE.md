@@ -1,51 +1,36 @@
-# What the MIT License does not cover
+# Third-Party Notices and License Exclusions
 
-The [MIT License](LICENSE) covers the code in each release of mongbat-ui and
-the documents that come with it. It does not cover the following. The paths
-below are paths inside a release's zip file.
+The [MIT License](LICENSE) covers the mongbat-ui source code and documentation shipped in each release. It does not cover the following files (paths are relative to the release zip):
 
-## Icons and textures
+## Icons and Textures
 
-The pictures under `Icons/` and `Textures/` were generated with AI tools as
-new versions of the icons in the Ultima Online Enhanced Client. Whether
-anyone holds a copyright in them is not settled. This project claims no
-copyright in them and grants no license to them.
+The images under `Icons/` and `Textures/` were generated with AI tools as replacements for icons in the Ultima Online Enhanced Client. Because copyright status for AI-generated artwork is unsettled, this project claims no copyright in them and grants no license to them.
 
 ## Fonts
 
-`Fonts/Inter-Regular.ttf` and `Fonts/Inter-Medium.ttf` are the Inter typeface,
-Copyright (c) 2016 The Inter Project Authors
-(<https://github.com/rsms/inter>). The authors license it under the SIL Open
-Font License 1.1. `Fonts/OFL.txt` holds that license.
+`Fonts/Inter-Regular.ttf` and `Fonts/Inter-Medium.ttf` are the Inter typeface, Copyright (c) 2016 The Inter Project Authors (<https://github.com/rsms/inter>), licensed under the SIL Open Font License 1.1 (`Fonts/OFL.txt`).
 
-## Material from the game client
+## Game Client Material
 
-Electronic Arts Inc. owns the material that these files take from the
-client's default interface.
+Electronic Arts Inc. owns the underlying game data and UI structure referenced by the following files:
 
-Two templates follow templates in it:
+Templates derived from the default client UI:
 
 - `UI/Drag.xml`
 - `UI/GenericGump.xml`
 
-These files hold tables of game data that match the tables in it:
+Data tables matching the default client UI:
 
-- `build/data/places.lua`: the named places on the map.
-- `Icons/icons.xml`: the number and the name of each icon.
-- `build/data/actionicons.lua` and `build/data/mapicons.lua`: the icons that
-  an action or a map marker can be given.
-- `build/data/stockCommands.lua`: the commands of the default interface's
-  Actions window.
-- `build/data/spellMenus.lua`: the spells that open a menu, and what each
-  menu offers.
-- `build/data/sextant.lua`: the arithmetic for a sextant reading.
-- `lua/iconsizes.lua`: the size of each icon's picture.
+- `build/data/places.lua`: Named map locations.
+- `Icons/icons.xml`: Icon IDs and names.
+- `build/data/actionicons.lua` and `build/data/mapicons.lua`: Action and map marker icon lists.
+- `build/data/stockCommands.lua`: Default Actions window commands.
+- `build/data/spellMenus.lua`: Spells that open sub-menus and their options.
+- `build/data/sextant.lua`: Sextant coordinate conversion constants.
+- `lua/iconsizes.lua`: Icon image dimensions.
 
-No file from the game client is in a release. To use this UI you need your
-own copy of the client.
+No game client files are distributed in any release. You need your own copy of the Ultima Online Enhanced Client to use this UI.
 
 ## Trademark
 
-Ultima Online is a trademark of Electronic Arts Inc. This project is not
-affiliated with, or endorsed by, Electronic Arts Inc. or Broadsword Online
-Games.
+Ultima Online is a trademark of Electronic Arts Inc. This project is not affiliated with or endorsed by Electronic Arts Inc. or Broadsword Online Games.
